@@ -1,0 +1,54 @@
+
+body {
+    margin: 0;
+    background: pink;
+    font-family: Arial, sans-serif;
+}
+
+.section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    width: 170px;
+    height: 245px;
+    background: #fdfdfd;
+    border: 2px solid #222;
+    border-radius: 5px;
+    position: relative;
+    padding: 10px;
+    margin-right: 30px;
+}
+
+.high {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-size: 25px;
+   justify-content: center;
+    
+}
+.tt {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transform: rotate(180deg);
+}
+
+.red{
+    color: rgb(255, 19, 19);
+}
